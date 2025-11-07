@@ -1,0 +1,102 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1f1f29;
+  font-family: "Arial", sans-serif;
+  color: white;
+}
+
+.mainsec {
+  text-align: center;
+  padding: 80px 60px;
+}
+
+.mainsec h1 {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.mainsec .categories {
+  margin-bottom: 50px;
+}
+
+.mainsec .categories ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.mainsec .categories ul li {
+  font-size: 18px;
+  color: #aaa;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.mainsec .categories ul li li.active, .mainsec .categories ul li li:hover {
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  text-decoration-thickness: 2px;
+  text-decoration-color: #6969e6;
+}
+
+.mainsec .gallery {
+  width: 70%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.mainsec .gallery .card {
+  text-align: center;
+}
+
+.mainsec .gallery .card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.mainsec .gallery .card h2 {
+  margin-top: 15px;
+  font-size: 20px;
+  color: white;
+}
+
+.mainsec .gallery .card p {
+  font-size: 16px;
+  color: #bbb;
+  margin-top: 5px;
+}
+
+/* FOOTER */
+footer {
+  background-color: black;
+  padding: 20px;
+  text-align: center;
+  font-size: 18px;
+  position: relative;
+  color: white;
+}
+
+/* RESPONSYWNOŚĆ */
+@media (max-width: 768px) {
+  .mainsec {
+    padding: 40px 20px;
+  }
+  .mainsec h1 {
+    font-size: 40px;
+  }
+  .mainsec .categories ul {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
